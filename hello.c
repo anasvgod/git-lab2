@@ -3,3 +3,4 @@ int main() {
     printf("Привет, мир!\n");
     return 0;
 }
+// Изменение программы — Dremin
